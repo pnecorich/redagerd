@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- Basic & Mobile SEO -->
+  <title>RedaGERD — Panduan Padat Buah Ramah Lambung, pH & Pemulihan Cepat</title>
+  <meta name="description" content="Panduan lengkap dan padat seputar GERD: daftar buah ramah lambung beserta kadar pH, pemicu yang dihindari, jadwal makan aman, kombinasi pemulihan, dan FAQ." />
+  <meta name="keywords" content="GERD, buah untuk GERD, asam lambung, buah pH tinggi, makanan ramah lambung, pemulihan GERD cepat, tips asam lambung" />
+  <meta name="author" content="RedaGERD" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0f766e" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="RedaGERD — Buah Ramah Lambung & Panduan Pemulihan Cepat" />
+  <meta property="og:description" content="Data pH buah, jadwal makan aman, buah pemicu yang harus dihindari, dan saran pemulihan GERD dalam satu halaman padat." />
+  <meta property="og:locale" content="id_ID" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Cpath d='M32 14c12 8 16 22 8 34-8-2-16-8-16-20 0-6 3-10 8-14z' fill='%2399f6e4'/%3E%3Cpath d='M32 14v34' stroke='%230f766e' stroke-width='2.5'/%3E%3C/svg%3E" />
+
+  <!-- Structured Data (JSON-LD) untuk SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalWebPage",
+    "name": "RedaGERD — Panduan Buah Ramah Lambung & Pemulihan",
+    "description": "Informasi padat mengenai buah rendah asam untuk membantu meredakan gejala GERD beserta saran pola makan dan pemulihan harian.",
+    "inLanguage": "id",
+    "about": {
+      "@type": "MedicalCondition",
+      "name": "Gastroesophageal Reflux Disease (GERD)"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Header & Floating Hamburger -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="navDrawer">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="brand-logo">Reda<span>GERD</span></div>
+    </div>
+  </header>
+
+  <!-- Slide-out Navigation Drawer -->
+  <nav class="nav-drawer" id="navDrawer" aria-label="Navigasi Utama">
+    <button class="nav-close" id="navClose" aria-label="Tutup menu">&times;</button>
+    <p class="nav-label">Lompat Cepat</p>
+    <ul class="nav-list">
+      <li><a href="#hero" data-scroll>Ringkasan</a></li>
+      <li><a href="#pilar" data-scroll>5 Pilar Cepat Pulih</a></li>
+      <li><a href="#buah-aman" data-scroll>8 Buah Ramah Lambung</a></li>
+      <li><a href="#hindari" data-scroll>Aman vs. Pemicu</a></li>
+      <li><a href="#jadwal" data-scroll>Jadwal &amp; Porsi Harian</a></li>
+      <li><a href="#kombinasi" data-scroll>Kombinasi Pemulihan</a></li>
+      <li><a href="#faq" data-scroll>Tanya Jawab (FAQ)</a></li>
+    </ul>
+  </nav>
+  <div class="nav-backdrop" id="navBackdrop"></div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="orb orb-1 parallax" data-speed="0.18" aria-hidden="true"></div>
+      <div class="orb orb-2 parallax" data-speed="-0.15" aria-hidden="true"></div>
+      <div class="orb orb-3 parallax" data-speed="0.22" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="hero-badge">Panduan Padat &amp; Ramah Lambung</span>
+          <h1>Tenangkan GERD<br />dengan Buah Tepat</h1>
+          <p class="hero-desc">
+            Memilih buah ber-pH mendekati netral, tinggi serat larut, dan kaya enzim alami membantu melapisi dinding kerongkongan, mempercepat pengosongan lambung, dan mencegah kambuh tanpa bergantung penuh pada obat pereda sesaat.
+          </p>
+          <div class="hero-metrics">
+            <div class="metric-pill"><strong>pH 5.0–6.7</strong><span>Target Buah Aman</span></div>
+            <div class="metric-pill"><strong>100–150g</strong><span>Porsi / Sesi</span></div>
+            <div class="metric-pill"><strong>3 Jam</strong><span>Jeda Sebelum Tidur</span></div>
+          </div>
+          <div class="hero-actions">
+            <a href="#buah-aman" class="btn btn-accent" data-scroll>Lihat Daftar Buah</a>
+            <a href="#jadwal" class="btn btn-ghost" data-scroll>Aturan Jam Makan</a>
+          </div>
+        </div>
+
+        <!-- Ilustrasi SVG Buah Ramah Lambung -->
+        <div class="hero-visual parallax" data-speed="-0.09" aria-hidden="true">
+          <svg viewBox="0 0 540 420" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+            <defs>
+              <radialGradient id="glowBg" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ccfbf1" stop-opacity="0.45"/>
+                <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="melonGrad" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#ecfccb"/>
+                <stop offset="60%" stop-color="#a3e635"/>
+                <stop offset="100%" stop-color="#4d7c0f"/>
+              </radialGradient>
+              <radialGradient id="papayaGrad" cx="35%" cy="30%" r="72%">
+                <stop offset="0%" stop-color="#fed7aa"/>
+                <stop offset="50%" stop-color="#fb923c"/>
+                <stop offset="100%" stop-color="#c2410c"/>
+              </radialGradient>
+              <radialGradient id="avoGrad" cx="35%" cy="30%" r="72%">
+                <stop offset="0%" stop-color="#d9f99d"/>
+                <stop offset="65%" stop-color="#65a30d"/>
+                <stop offset="100%" stop-color="#14532d"/>
+              </radialGradient>
+              <filter id="drop" x="-15%" y="-15%" width="130%" height="130%">
+                <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#042f2e" flood-opacity="0.32"/>
+              </filter>
+            </defs>
+
+            <circle cx="270" cy="210" r="190" fill="url(#glowBg)"/>
+
+            <!-- Melon Honeydew -->
+            <g class="fruit-float f1" filter="url(#drop)">
+              <circle cx="372" cy="145" r="68" fill="#166534"/>
+              <circle cx="372" cy="145" r="60" fill="url(#melonGrad)"/>
+              <circle cx="372" cy="145" r="24" fill="#f7fee7" opacity="0.88"/>
+              <ellipse cx="348" cy="118" rx="18" ry="8" fill="#fff" opacity="0.3" transform="rotate(-30 348 118)"/>
+            </g>
+
+            <!-- Pepaya Matang -->
+            <g class="fruit-float f2" filter="url(#drop)">
+              <ellipse cx="225" cy="212" rx="92" ry="64" transform="rotate(-22 225 212)" fill="url(#papayaGrad)"/>
+              <ellipse cx="225" cy="212" rx="46" ry="26" transform="rotate(-22 225 212)" fill="#7c2d12" opacity="0.18"/>
+              <g fill="#1c1917" opacity="0.85">
+                <circle cx="210" cy="212" r="3.5"/><circle cx="222" cy="204" r="3.2"/><circle cx="235" cy="210" r="3.5"/>
+                <circle cx="220" cy="220" r="3.2"/><circle cx="232" cy="224" r="3.0"/><circle cx="244" cy="202" r="3.0"/>
+              </g>
+              <ellipse cx="182" cy="172" rx="26" ry="10" transform="rotate(-28 182 172)" fill="#fff" opacity="0.32"/>
+            </g>
+
+            <!-- Pisang -->
+            <g class="fruit-float f3" filter="url(#drop)">
+              <path d="M115 268 C155 296, 215 288, 250 245 C235 268, 185 316, 118 286 Z" fill="#fef08a"/>
+              <path d="M110 258 C152 292, 218 282, 254 236 C244 268, 180 318, 108 278 Z" fill="#facc15"/>
+              <circle cx="110" cy="266" r="5" fill="#78350f"/>
+              <circle cx="253" cy="236" r="4.5" fill="#78350f"/>
+            </g>
+
+            <!-- Alpukat -->
+            <g class="fruit-float f4" filter="url(#drop)">
+              <ellipse cx="358" cy="268" rx="46" ry="54" fill="#14532d"/>
+              <ellipse cx="358" cy="268" rx="39" ry="47" fill="url(#avoGrad)"/>
+              <ellipse cx="358" cy="282" rx="18" ry="20" fill="#78350f"/>
+              <ellipse cx="352" cy="274" rx="6" ry="4" fill="#fff" opacity="0.28" transform="rotate(-25 352 274)"/>
+            </g>
+
+            <!-- Daun Sage -->
+            <g class="fruit-float f5">
+              <path d="M132 136 C155 96, 198 92, 210 116 C188 148, 152 152, 132 136Z" fill="#5eead4" opacity="0.82"/>
+              <path d="M430 220 C442 198, 464 196, 470 212 C458 228, 440 230, 430 220Z" fill="#99f6e4" opacity="0.72"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 PILAR PEMULIHAN CEPAT -->
+    <section class="category-strip" id="pilar">
+      <div class="container">
+        <div class="category-grid">
+          <div class="cat-card cat-teal reveal">
+            <span class="cat-num">01</span>
+            <strong>pH Rendah Asam</strong>
+            <span>Pilih buah pH &gt; 5.0</span>
+          </div>
+          <div class="cat-card cat-sage reveal">
+            <span class="cat-num">02</span>
+            <strong>Porsi Kecil</strong>
+            <span>100–150g per sesi</span>
+          </div>
+          <div class="cat-card cat-sand reveal">
+            <span class="cat-num">03</span>
+            <strong>Kunyah Halus</strong>
+            <span>25–30x kunyahan</span>
+          </div>
+          <div class="cat-card cat-peach reveal">
+            <span class="cat-num">04</span>
+            <strong>Suhu Ruang</strong>
+            <span>Hindari terlalu dingin</span>
+          </div>
+          <div class="cat-card cat-slate reveal">
+            <span class="cat-num">05</span>
+            <strong>Jeda Tidur</strong>
+            <span>Minimal 3 jam kosong</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 BUAH RAMAH LAMBUNG -->
+    <section class="section section-light" id="buah-aman">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Data Nutrisi &amp; Estimasi pH</span>
+          <h2>8 Buah Terbaik untuk Menyokong Pemulihan GERD</h2>
+          <p>Prioritaskan buah matang sempurna, manis alami, dan minim serat kasar yang sulit dicerna saat lambung sedang sensitif.</p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card tilt-card theme-teal reveal">
+            <div class="card-shine"></div>
+            <div class="ph-tag">pH ~5.6</div>
+            <h3>Pisang Matang</h3>
+            <div class="chip">Pelapis Alami</div>
+            <p>Mengandung antasida alami &amp; kalium tinggi untuk melapisi mukosa kerongkongan dan meredakan sensasi perih terbakar.</p>
+            <div class="mini-bars"><span>Serat: 2.6g</span><span>Saran: Sarapan</span></div>
+          </article>
+
+          <article class="benefit-card tilt-card theme-peach reveal">
+            <div class="card-shine"></div>
+            <div class="ph-tag">pH ~5.5</div>
+            <h3>Pepaya</h3>
+            <div class="chip">Enzim Papain</div>
+            <p>Mempercepat pemecahan protein dan pengosongan lambung agar gas tidak menumpuk lalu mendorong asam naik ke atas.</p>
+            <div class="mini-bars"><span>Air: 88%</span><span>Saran: Camilan</span></div>
+          </article>
+
+          <article class="benefit-card tilt-card theme-sage reveal">
+            <div class="card-shine"></div>
+            <div class="ph-tag">pH ~6.3</div>
+            <h3>Melon &amp; Honeydew</h3>
+            <div class="chip">Basa Ringan</div>
+            <p>Kaya magnesium—mineral utama dalam obat lambung—serta sangat menghidrasi untuk membantu menetralkan asam berlebih.</p>
+            <div class="mini-bars"><span>Air: 90%</span><span>Saran: Siang</span></div>
+          </article>
+
+          <article class="benefit-card tilt-card theme-teal reveal">
+            <div class="card-shine"></div>
+            <div class="ph-tag">pH ~5.2</div>
+            <h3>Semangka</h3>
+            <div class="chip">Hidrasi Cepat</div>
+            <p>Menyegarkan dan menenangkan iritasi ringan di tenggorokan. Potong kecil dan hindari dimakan dingin langsung dari kulkas.</p>
+            <div class="mini-bars"><span>Air: 92%</span><span>Saran: Siang</span></div>
+          </article>
+
+          <article class="benefit-card tilt-card theme-sage reveal">
+            <div class="card-shine"></div>
+            <div class="ph-tag">pH ~6.5</div>
+            <h3>Alpukat</h3>
+            <div class="chip">Lemak Sehat</div>
+            <p>Sumber lemak tak jenuh tunggal yang lebih ramah lambung dibanding lemak gorengan, membantu kenyang lebih lama.</p>
+            <div class="mini-bars"><span>Porsi: ½ buah</span><span>Saran: Pagi/Siang</span></div>
+          </article>
+
+          <article class="benefit-card tilt-card theme-sand reveal">
+            <div class="card-shine"></div>
+            <div class="ph-tag">pH ~4.0–4.5</div>
+            <h3>Pir (Kupas Kulit)</h3>
+            <div class="chip">Serat Pektin</div>
+            <p>Tekstur lembutnya sangat aman untuk pencernaan sensitif. Kupas kulitnya saat fase akut agar tidak memicu begah.</p>
+            <div class="mini-bars"><span>Serat: 3.1g</span><span>Saran: Sore</span></div>
+          </article>
+
+          <article class="benefit-card tilt-card theme-peach reveal">
+            <div class="card-shine"></div>
+            <div class="ph-tag">pH ~4.0</div>
+            <h3>Apel Manis (Fuji)</h3>
+            <div class="chip">Alkali Ringan</div>
+            <p>Pilih varietas merah manis (bukan apel hijau asam). Kukus sebentar atau kupas kulitnya bila lambung sedang sangat perih.</p>
+            <div class="mini-bars"><span>Kalsium &amp; K</span><span>Saran: Siang</span></div>
+          </article>
+
+          <article class="benefit-card tilt-card theme-sand reveal">
+            <div class="card-shine"></div>
+            <div class="ph-tag">pH ~5.8</div>
+            <h3>Kurma (1–2 Butir)</h3>
+            <div class="chip">Energi Cepat</div>
+            <p>Pengganti gula rafinasi yang aman bila lambung terasa lemas. Batasi 1–2 butir saja karena kandungan gula alaminya padat.</p>
+            <div class="mini-bars"><span>Rendah Asam</span><span>Saran: Pagi</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AMAN VS PEMICU -->
+    <section class="section section-tint" id="hindari">
+      <div class="container">
+        <div class="split-grid">
+          <div class="split-text reveal">
+            <span class="section-eyebrow">Seleksi Ketat Saat Fase Pemulihan</span>
+            <h2>Hindari Pemicu, Utamakan Pelapis</h2>
+            <p>Saat kerongkongan sedang meradang, buah yang tampak "sehat" sekalipun dapat memicu refluks berat jika memiliki pH rendah atau melemahkan katup lambung.</p>
+            <ul class="fact-list list-safe">
+              <li><strong>Aman dikonsumsi:</strong> Pisang matang, pepaya, melon, semangka, alpukat, pir kupas, apel merah manis, dan air kelapa murni (tanpa es).</li>
+              <li><strong>Trik pengolahan:</strong> Mengukus apel atau pir selama 5 menit membuatnya super lembut dan mengurangi risiko perut kembung.</li>
+              <li><strong>Pilih yang matang:</strong> Pisang kehijauan atau pepaya mengkal memiliki pati resisten tinggi yang lebih lambat dicerna.</li>
+            </ul>
+          </div>
+
+          <div class="avoid-box reveal">
+            <div class="avoid-head">
+              <span class="avoid-badge">Wajib Hindari Sementara</span>
+              <h3>Buah &amp; Olahan Pemicu GERD</h3>
+            </div>
+            <ul class="fact-list list-danger">
+              <li><strong>Sitrus (pH 2.0–3.5):</strong> Jeruk, lemon, jeruk nipis, dan jeruk bali mengiritasi dinding esofagus secara langsung.</li>
+              <li><strong>Tomat &amp; Sausnya:</strong> Asam malat dan sitratnya memicu sensasi panas di dada (<em>heartburn</em>).</li>
+              <li><strong>Nanas &amp; Mangga Muda:</strong> Tinggi asam organik yang memicu produksi asam lambung berlebih.</li>
+              <li><strong>Jus Kemasan &amp; Buah Kering Asam:</strong> Gula tinggi dan pengawet sitrat memperparah fermentasi gas.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JADWAL & PORSI HARIAN -->
+    <section class="section section-light" id="jadwal">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Ritme Pencernaan Stabil</span>
+          <h2>Panduan Waktu, Porsi &amp; Kebiasaan Harian</h2>
+          <p>Pola makan teratur mencegah lambung kosong terlalu lama sekaligus mencegah tekanan berlebih dari porsi yang kebesaran.</p>
+        </div>
+
+        <div class="guide-grid">
+          <article class="guide-card reveal">
+            <span class="guide-label label-teal">Pagi (07.00–09.00)</span>
+            <h3>Pelapisan Awal</h3>
+            <p>Mulai dengan air hangat, lalu 1 buah pisang matang atau ½ alpukat bersama bubur oat hangat. Hindari kopi di perut kosong.</p>
+          </article>
+
+          <article class="guide-card reveal">
+            <span class="guide-label label-sage">Siang (10.30 &amp; 15.00)</span>
+            <h3>Jeda Antara Makan</h3>
+            <p>Konsumsi 100–150g pepaya atau melon di antara makan utama agar lambung tidak kosong lebih dari 4 jam berturut-turut.</p>
+          </article>
+
+          <article class="guide-card reveal">
+            <span class="guide-label label-peach">Malam (Maks. 19.00)</span>
+            <h3>Aturan 3 Jam Kosong</h3>
+            <p>Hindari buah tinggi air tepat sebelum tidur agar tidak memicu refluks malam. Posisikan bantal lebih tinggi 15–20 cm dan tidur miring ke kiri.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KOMBINASI PEMULIHAN -->
+    <section class="section section-tint" id="kombinasi">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Sinergi Lembut</span>
+          <h2>3 Kombinasi Ramah Lambung</h2>
+          <p>Arahkan kursor (atau ketuk di ponsel) untuk melihat detail kombinasi penenang lambung.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="pairing-card tilt-card accent-teal reveal">
+            <div class="card-shine"></div>
+            <span class="card-pill pill-teal">Pagi Hangat</span>
+            <h3>Pisang + Oat Hangat</h3>
+            <p class="card-meta">Tinggi Serat Larut • pH Stabil</p>
+            <p>Oat menyerap kelebihan asam lambung sementara pisang memberi lapisan pelindung lembut dan energi bertahap.</p>
+          </article>
+
+          <article class="pairing-card tilt-card accent-peach reveal">
+            <div class="card-shine"></div>
+            <span class="card-pill pill-peach">Redakan Begah</span>
+            <h3>Pepaya + Air Hangat</h3>
+            <p class="card-meta">Enzim Papain • Cepat Cerna</p>
+            <p>Menghangatkan saluran cerna setelah makan berat untuk membantu melancarkan pengosongan lambung dan mengurangi sendawa.</p>
+          </article>
+
+          <article class="pairing-card tilt-card accent-sage reveal">
+            <div class="card-shine"></div>
+            <span class="card-pill pill-sage">Siang Segar</span>
+            <h3>Melon + Air Kelapa</h3>
+            <p class="card-meta">Elektrolit Alami • Hidrasi</p>
+            <p>Mengembalikan elektrolit tanpa rasa asam saat badan terasa lemas akibat mual atau nafsu makan yang menurun.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="section section-light" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">Pertanyaan Umum</span>
+          <h2>Tanya Jawab Seputar GERD &amp; Buah</h2>
+          <p>Jawaban singkat dan praktis untuk kondisi sehari-hari.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>Bolehkah makan buah saat perut benar-benar kosong?</summary>
+            <p>Pisang matang, pepaya, dan melon umumnya aman dalam porsi kecil. Namun jika lambung Anda sangat sensitif, lapisi dulu dengan sedikit air hangat atau oatmeal.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Lebih baik buah potong atau dijadikan jus?</summary>
+            <p>Buah potong jauh lebih baik. Mengunyah merangsang produksi air liur yang bersifat basa (alkali alami) untuk membantu menetralkan asam di kerongkongan.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Kapan harus segera ke dokter?</summary>
+            <p>Segera periksa jika muncul tanda bahaya seperti nyeri dada hebat, sulit menelan, muntah darah/hitam, berat badan turun drastis tanpa sebab, atau keluhan tidak membaik lebih dari 2 minggu.</p>
+          </details>
+        </div>
+
+        <p class="disclaimer reveal">
+          <strong>Catatan Medis:</strong> Informasi ini bersifat edukasi nutrisi harian untuk membantu pemulihan dan tidak menggantikan diagnosis atau pengobatan dokter.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Reda<span>GERD</span></div>
+      <p class="footer-copy">&copy; <span id="year">2026</span> RedaGERD. Panduan Edukasi Lambung.</p>
+      <a href="#hero" class="back-top" data-scroll aria-label="Kembali ke atas">&uarr; Atas</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
